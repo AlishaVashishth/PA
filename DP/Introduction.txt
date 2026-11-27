@@ -1,0 +1,39 @@
+# Dynamic Programming
+
+Fibonacci series:
+
+0,1,1,2,3,5,8,13,21,....
+F(n) = F(n-1)+F(n-2)
+F(5) = F(4)+F(3) = 3+2 = 5
+
+    - calculating same terms again and again
+
+
+## Two Important Properties of DP:
+
+1. Overlapping Subproblem:
+    sub problems repeating again and again.
+
+2. Optimal Structure:
+    the solution of a larger problem is derived from sub problems.
+
+
+## 4 Steps to solve a DP problem:
+
+1. State: 
+    what would dp[i] represent?
+
+2. Transition
+
+3. Base Case
+
+4. Answer
+
+## Two approaches to solve DP:
+
+1. Memoization
+    - (Top to bottom)
+
+2. Tabulation
+    - (Bottom to Top)
+
